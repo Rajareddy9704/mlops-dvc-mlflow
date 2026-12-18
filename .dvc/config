@@ -1,4 +1,6 @@
 [core]
-    remote = dvcremote
+    remote = wineremote
 ['remote "dvcremote"']
+    url = s3://mlops-demo-dvc-raja-17
+['remote "wineremote"']
     url = s3://mlops-demo-dvc-raja-17
